@@ -1,1 +1,3 @@
 # Atemoyra
+
+const nama = "Ate";
